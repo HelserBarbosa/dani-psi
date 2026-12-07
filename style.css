@@ -202,3 +202,39 @@ section.soft { background: var(--green-soft); }
   .wa-float__bubble { font-size: .85rem; padding: 8px 14px; }
 }
 .site-footer { padding-bottom: 104px; }
+
+/* Foto na seção inicial */
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+  gap: 48px;
+  align-items: center;
+}
+.hero-photo { margin: 0; }
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 15%;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .15);
+}
+@media (max-width: 820px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-photo { max-width: 300px; }
+}
+
+/* Aspas decorativas nas caixas de depoimento */
+.depoimento::before {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 14px;
+  background: url("aspas.png") no-repeat left center / contain;
+}
+
+/* Botões lado a lado (Para psis) */
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
