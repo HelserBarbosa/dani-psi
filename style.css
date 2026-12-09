@@ -109,7 +109,7 @@ section.soft { background: var(--green-soft); }
 .card p:last-child { margin-bottom: 0; }
 .card .meta { font-size: .85rem; color: var(--muted); }
 
-.page-title { padding: 56px 0 8px; }
+.page-title { padding: 56px 20px 8px; }
 .prose { max-width: 700px; }
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: .4em; }
@@ -238,3 +238,28 @@ section.soft { background: var(--green-soft); }
 
 /* Botões lado a lado (Para psis) */
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+
+/* Lista de posts com foto (Posts) */
+.post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, 1fr);
+}
+@media (min-width: 700px) { .post-list { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 900px) { .post-list { grid-template-columns: repeat(5, 1fr); } }
+.post-card {
+  display: block;
+  height: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.post-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, .12); }
+.post-card img { display: block; width: 100%; height: auto; }
+.post-card__cta { display: block; padding: 10px 14px; color: var(--green); font-weight: 600; font-size: .9rem; }
