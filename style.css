@@ -12,7 +12,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-y: scroll; scrollbar-gutter: stable; }
 
 body {
   margin: 0;
@@ -263,3 +263,8 @@ section.soft { background: var(--green-soft); }
 .post-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, .12); }
 .post-card img { display: block; width: 100%; height: auto; }
 .post-card__cta { display: block; padding: 10px 14px; color: var(--green); font-weight: 600; font-size: .9rem; }
+
+p {
+  text-align: justify;
+}
+
